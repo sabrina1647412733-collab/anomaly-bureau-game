@@ -1,3 +1,18 @@
+<div align="center">
+
+# 诡异事务局 · Anomaly Bureau
+
+**第一人称叙事恐怖 · 规则怪谈调查**
+
+![Godot](https://img.shields.io/badge/Godot-4.7.2-478CBF?logo=godotengine&logoColor=white)
+![Status](https://img.shields.io/badge/状态-第一案完整可玩-red)
+
+回潮镇的夜里，规则贴在墙上。看懂它们，活过三夜。
+
+</div>
+
+---
+
 # 诡异事务局 · 回潮
 
 Godot 4.7.2 的第一人称叙事恐怖游戏。所有开发继续在此工程进行。
