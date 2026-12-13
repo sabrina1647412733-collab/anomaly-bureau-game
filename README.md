@@ -6,9 +6,9 @@
 
 **第一人称叙事恐怖 · 规则怪谈调查**
 
-![Godot](https://img.shields.io/badge/Godot-4.7.2-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Platform](https://img.shields.io/badge/Windows-PC-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/第一案-完整可玩-red?style=for-the-badge)
+![Godot](https://img.shields.io/badge/Godot-4.7.2-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![Platform](https://img.shields.io/badge/Windows-PC-blue?style=flat-square)
+![Status](https://img.shields.io/badge/第一案-完整可玩-red?style=flat-square)
 
 > 回潮镇的夜里，规则贴在墙上。
 > 看懂它们，活过三夜。
